@@ -17,12 +17,4 @@
 
 I combine technical and creative skills to build user-centered products, with a focus on front-end development, UI/UX, and graphic design.
 
-## Languages, Tools and Tech Stacks
-
-![Tech Stack](https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,php,laravel,mysql,mongodb,sqlite,prisma,firebase,flutter,unity,cs,arduino,py,tensorflow,git,github,gitlab,vscode,vercel,figma&perline=13)
-
-**Also:** CorelDRAW, Canva, CapCut, Payload CMS, MinIO, MQTT, ESP32, Machine Learning (TensorFlow, Keras), Google Colab, Roboflow, Railway
-
-## Just for Fun
-
 ![Cute Cat](https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy.gif)
